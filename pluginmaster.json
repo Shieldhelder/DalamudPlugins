@@ -107,7 +107,7 @@
   "InternalName": "AutoTreasureHunt",
   "AssemblyVersion": "0.2.0.0",
   "Description": "目前仅支持自动购买/解读神秘地图并完成星光变石挖宝循环",
-   "ApplicableVersion": "any",
+  "ApplicableVersion": "any",
   "RepoUrl": "",
   "DalamudApiLevel": 15,
   "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/AutoTreasureHunt.zip",
