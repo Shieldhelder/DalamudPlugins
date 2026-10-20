@@ -110,7 +110,7 @@
    "ApplicableVersion": "any",
   "RepoUrl": "",
   "DalamudApiLevel": 15,
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/NearbyPlayerDetector.zip",
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/AutoTreasureHunt.zip",
   "LoadRequiredState": 0,
   "LoadSync": false,
   "CanUnloadAsync": false,
