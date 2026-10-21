@@ -137,4 +137,40 @@
   "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FFXIVNetworkPacketAnalysisTool.zip",
   "IconUrl": "https://raw.githubusercontent.com/extrant/IMGSave/refs/heads/main/FFXivStorkLauncher/NPATool.png"
 },
+{
+  "Author": "OmegaJackie / Shieldhelder",
+  "Name": "Relicable",
+  "InternalName": "Relicable",
+  "AssemblyVersion": "1.5.9.7",
+  "TestingAssemblyVersion": "1.5.9.7",
+  "Description": "面向 ARR 黄道古武任务线的数据驱动自动化引擎（国服中文本地化）。自动规划并执行魂晶 FATE、魂灵文书、新星魔晶石、镇魂刷光与加尔赞/盖罗尔特强化交付，通过 IPC 调度 vnavmesh / BossMod Reborn / Rotation Solver Reborn / Wrath Combo / Lifestream / TextAdvance / AutoDuty。",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Shieldhelder/Relicable",
+  "Tags": [
+    "relic",
+    "zodiac",
+    "automation",
+    "arr",
+    "atma",
+    "animus",
+    "novus",
+    "nexus",
+    "zeta"
+  ],
+  "CategoryTags": [
+    "utility"
+  ],
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadCount": 0,
+  "LastUpdate": 0,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Relicable.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Relicable.zip",
+  "IconUrl": "https://raw.githubusercontent.com/Shieldhelder/Relicable/main/icon.png",
+  "Punchline": "自动推进 ARR 黄道古武任务线",
+  "AcceptsFeedback": false,
+  "FeedbackMessage": "请在 GitHub 反馈问题：https://github.com/Shieldhelder/Relicable/issues"
+}
 ]
