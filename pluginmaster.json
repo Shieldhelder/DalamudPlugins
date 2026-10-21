@@ -117,5 +117,24 @@
   "LoadPriority": 0,
   "Punchline": "自动挖宝循环",
   "AcceptsFeedback": true
-  }
+  },
+{
+  "Author": "Siren",
+  "Name": "FFXIV Network Packet Analysis Tool",
+  "Punchline": "FFXIV NPATool",
+  "Description": "一个用于分析游戏内网络包详细内容的Debug工具，更推荐开发人员使用。",
+  "InternalName": "FFXIVNetworkPacketAnalysisTool",
+  "AssemblyVersion": "0.1.4.0",
+  "RepoUrl": "https://github.com/extrant/FFXIVNetworkPacketAnalysisTool",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "TestingDalamudApiLevel": 15,
+  "IsHide": "False",
+  "IsTestingExclusive": "False",
+  "DownloadCount": 1919810,
+  "LastUpdate": 0,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FFXIVNetworkPacketAnalysisTool.zip",
+  "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FFXIVNetworkPacketAnalysisTool.zip",
+  "IconUrl": "https://raw.githubusercontent.com/extrant/IMGSave/refs/heads/main/FFXivStorkLauncher/NPATool.png"
+},
 ]
