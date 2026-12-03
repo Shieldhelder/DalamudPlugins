@@ -173,7 +173,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Rotation Solver Reborn",
     "InternalName": "RotationSolver",
-    "AssemblyVersion": "7.5.108.15",
+    "AssemblyVersion": "7.5.8.115",
     "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully. 另外加入Relicable的爆发循环。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
@@ -199,8 +199,8 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "AcceptsFeedback": true,
     "DownloadCount": 0,
-    "LastUpdate": 1796326384,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/RotationSolver.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/RotationSolver.zip"
+    "LastUpdate": 1796326578,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/RotationSolver.zip?v=7.5.8.115",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/RotationSolver.zip?v=7.5.8.115"
   }
 ]
