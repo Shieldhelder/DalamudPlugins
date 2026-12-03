@@ -152,7 +152,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "2.6.0.13",
+    "AssemblyVersion": "2.6.0.113",
     "Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shieldhelder/Lifestream",
@@ -165,7 +165,7 @@
     "Punchline": "快捷使用都市传送网与跨界传送。",
     "AcceptsFeedback": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796324528,
+    "LastUpdate": 1796325676,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Lifestream.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Lifestream.zip"
   }
