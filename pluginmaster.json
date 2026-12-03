@@ -178,5 +178,26 @@
     "Changelog": "1.6.0.8 国服：下坐骑前等待 vnav 导航结束，避免移动中误判落点或误下坐骑。",
     "AcceptsFeedback": false,
     "FeedbackMessage": "请在 GitHub 反馈问题：https://github.com/Shieldhelder/Relicable/issues"
+  },
+  {
+    "Author": "NightmareXIV",
+    "Name": "Lifestream",
+    "InternalName": "Lifestream",
+    "AssemblyVersion": "2.6.0.13",
+    "Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Shieldhelder/Lifestream",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/icons/lifestream.png",
+    "Punchline": "快捷使用都市传送网与跨界传送。",
+    "AcceptsFeedback": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796324528,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Lifestream.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/Lifestream.zip"
   }
 ]
