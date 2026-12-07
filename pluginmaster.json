@@ -207,8 +207,8 @@
     "Author": "decorwdyun",
     "Name": "FastDalamudCN",
     "InternalName": "FuckDalamudCN",
-    "AssemblyVersion": "2.1.0.1",
-    "Description": "- 卫月第三方库（Github）加速服务（默认开启）\n- 卫月主库插件简介翻译（默认开启）\n- 支持自定义 HTTP 本地代理与自定义/可选 GitHub 加速节点（默认关闭远端节点同步）",
+    "AssemblyVersion": "2.1.0.2",
+    "Description": "- 卫月第三方库（Github）加速服务（默认开启）\n- 卫月主库插件简介翻译（默认开启）\n- 支持自动识别 / 自定义 HTTP / 直连代理模式与自定义/可选 GitHub 加速节点（默认关闭远端节点同步）",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shieldhelder/FastDalamudCN",
     "Tags": [
@@ -229,9 +229,9 @@
     "Punchline": "CN Only! 卫月第三方库（Github）加载和下载加速服务、主库插件简介翻译 原 FuckDalamudCN",
     "AcceptsFeedback": true,
     "DownloadCount": 0,
-    "LastUpdate": 1796653629,
-    "Changelog": "v2.1.0.1: 支持切换为自定义 HTTP 本地代理；支持勾选/添加/删除自定义 GitHub 加速节点并独立显示测速状态；默认关闭远端节点自动同步。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.1",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.1"
+    "LastUpdate": 1796655390,
+    "Changelog": "v2.1.0.2: 代理设置新增「直连」模式（自动识别 / 自定义 HTTP / 直连三选一）。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.2",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.2"
   }
 ]
