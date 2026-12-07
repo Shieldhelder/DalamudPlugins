@@ -233,5 +233,34 @@
     "Changelog": "v2.1.0.4: 关于页面补充原始版本与当前构建仓库链接。",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.4",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.4"
+  },
+  {
+    "Author": "Gemini",
+    "Name": "角色选择服务器过滤",
+    "InternalName": "CharaSelectWorldFilter",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "仅在角色选择界面的「选择服务器组」列表中隐藏没有角色的服务器，避免误选空服务器。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Shieldhelder/CharaSelectWorldFilter",
+    "Tags": [
+      "ui",
+      "lobby",
+      "charaselect",
+      "world"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "IconUrl": "",
+    "Punchline": "角色选择界面隐藏无角色服务器",
+    "AcceptsFeedback": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796669666,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/CharaSelectWorldFilter.zip?v=1.0.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/CharaSelectWorldFilter.zip?v=1.0.0.0"
   }
 ]
