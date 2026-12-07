@@ -207,7 +207,7 @@
     "Author": "decorwdyun",
     "Name": "FastDalamudCN",
     "InternalName": "FuckDalamudCN",
-    "AssemblyVersion": "2.1.0.2",
+    "AssemblyVersion": "2.1.0.3",
     "Description": "- 卫月第三方库（Github）加速服务（默认开启）\n- 卫月主库插件简介翻译（默认开启）\n- 支持自动识别 / 自定义 HTTP / 直连代理模式与自定义/可选 GitHub 加速节点（默认关闭远端节点同步）",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Shieldhelder/FastDalamudCN",
@@ -229,9 +229,9 @@
     "Punchline": "CN Only! 卫月第三方库（Github）加载和下载加速服务、主库插件简介翻译 原 FuckDalamudCN",
     "AcceptsFeedback": true,
     "DownloadCount": 0,
-    "LastUpdate": 1796655390,
-    "Changelog": "v2.1.0.2: 代理设置新增「直连」模式（自动识别 / 自定义 HTTP / 直连三选一）。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.2",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.2"
+    "LastUpdate": 1796655800,
+    "Changelog": "v2.1.0.3: 接管 PluginManager 内部 HttpClient 并将下载超时放宽至 240 秒，优化大体积插件包下载稳定性。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.3",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Shieldhelder/DalamudPlugins/main/plugins/FastDalamudCN.zip?v=2.1.0.3"
   }
 ]
